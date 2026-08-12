@@ -1,0 +1,7 @@
+node_modules/
+.pnpm-store/
+dist/
+*.tsbuildinfo
+vite-output.log
+vite-error.log
+Untitled-1.txt
